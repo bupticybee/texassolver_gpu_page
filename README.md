@@ -12,6 +12,7 @@ The site is a static multilingual product page built for:
 
 Build the static site:
 
+
 ```bash
 npm run build
 ```
